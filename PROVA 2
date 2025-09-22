@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestione Uscite Didattiche</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #1a73e8;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .module-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .module-list li {
+            margin-bottom: 20px;
+        }
+
+        .module-link {
+            display: block;
+            padding: 15px 25px;
+            background-color: #1a73e8;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.2s;
+            font-weight: 500;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .module-link:hover {
+            background-color: #155bb3;
+            transform: translateY(-2px);
+        }
+
+        .module-link:active {
+            transform: translateY(0);
+        }
+        
+        .icon {
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Modulo Uscite Didattiche</h1>
+        <p>Seleziona e scarica il modulo di cui hai bisogno per organizzare la tua uscita didattica. Tutti i moduli sono in formato PDF.</p>
+        <ul class="module-list">
+            <li>
+                <a href="modules/authorization_school_trip.pdf" class="module-link" download>
+                    <span class="icon">&#x1F4DD;</span> Autorizzazione per organizzare l'uscita
+                </a>
+            </li>
+            <li>
+                <a href="modules/parental_consent.pdf" class="module-link" download>
+                    <span class="icon">&#x1F46A;</span> Autorizzazioni dei genitori
+                </a>
+            </li>
+            <li>
+                <a href="modules/payment_form.pdf" class="module-link" download>
+                    <span class="icon">&#x1F4B3;</span> Modulo di pagamento
+                </a>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
